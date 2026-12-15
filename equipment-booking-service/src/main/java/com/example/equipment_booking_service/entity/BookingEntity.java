@@ -27,7 +27,7 @@ LocalDateTime dateCreated;
 LocalDateTime dateExpired;
 
 
-enum BookingStatus {
+public enum BookingStatus {
     PENDING,
     APPROVED,
     REJECTED,
